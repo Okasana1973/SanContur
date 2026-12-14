@@ -1,0 +1,11 @@
+{
+  "name": "sankontur",
+  "version": "1.0.0",
+  "private": true,
+  "description": "СанКонтур — служба обработки помещений и участков",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "check": "node --check app.js && node --check site-config.js && node --check scripts/serve.mjs && node --check scripts/build.mjs && node --test tests/site.test.mjs"
+  }
+}
